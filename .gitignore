@@ -1,0 +1,55 @@
+# ------------------------------------------------------------------------------
+# Recommended gitignore for modern ASP.NET Core projects (version 8.0+)
+# ------------------------------------------------------------------------------
+
+## Visual Studio & Rider
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Binaries and Build Artifacts
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.pdb
+*.bak
+*.exe
+*.dll
+
+# NuGet
+*.nupkg
+# The packages directory (where restored packages are stored)
+[Pp]ackages/
+# VS generated files
+.nuget/
+
+# Logs
+*.log
+
+# Test Results
+TestResults/
+
+# Database files
+*.mdf
+*.ldf
+*.sdf
+
+# ASP.NET Core web-specific files
+appsettings.Development.json
+appsettings.Staging.json
+appsettings.Production.json
+# Often contains secrets, better to keep this out unless using environment variables
+# Note: Ensure you store production secrets in environment variables or a secure vault.
+appsettings*.json.user
+
+# Tools
+.toolscache/
+
+# Rider files
+.idea/
+
+# Windows
+Thumbs.db
